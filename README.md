@@ -1,4 +1,4 @@
-# Screening bridges for below-Good condition from inventory data
+# Screening bridges for below-Good condition — Radia Tahmeem Kabir, CAP 5937 Fall 2026, UCF
 
 CAP 5937 final project. Everything is in `bridge_condition_screening.ipynb` (already run; results are in `outputs/`).
 

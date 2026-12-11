@@ -1,0 +1,7 @@
+model,training data,n train,ROC-AUC,avg precision,balanced acc,F1,Poor caught
+Logistic regression,FL 2025 (other counties),9200,0.8025,0.7535,0.7337,0.6918,0.9231
+Logistic regression,GA + AL 2025 only,31271,0.7753,0.7196,0.6498,0.5221,0.7473
+Logistic regression,FL + GA + AL 2025,40471,0.7953,0.7468,0.7196,0.6752,0.8791
+Random forest,FL 2025 (other counties),9200,0.8196,0.7799,0.7447,0.7045,0.9451
+Random forest,GA + AL 2025 only,31271,0.7618,0.7158,0.6521,0.5604,0.7363
+Random forest,FL + GA + AL 2025,40471,0.8199,0.7838,0.7388,0.6969,0.9451

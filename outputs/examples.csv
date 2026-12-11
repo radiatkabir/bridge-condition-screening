@@ -1,0 +1,17 @@
+bridge_no,county,age,material,span_type,over_water,aadt,risk,cond_class,case
+560049,FL-077,68.0,C,S-T,Y,250.0,0.979,P,highest risk
+610044,FL-133,68.0,C,S-T,Y,900.0,0.968,P,highest risk
+740068,FL-089,68.0,C,S-T,Y,1700.0,0.965,F,highest risk
+560031,FL-077,61.0,C,S-T,Y,350.0,0.964,F,highest risk
+534134,FL-063,54.0,T,GB-T,Y,44.0,0.963,P,highest risk
+530022,FL-063,63.0,C,S-T,Y,1400.0,0.961,F,highest risk
+614135,FL-133,46.0,T,GB-T,Y,50.0,0.958,F,highest risk
+530043,FL-063,72.0,C,C-T,Y,1400.0,0.957,F,highest risk
+790239,FL-127,8.0,C,GB-T,N,14500.0,0.072,F,"missed (rated F/P, low risk)"
+790231,FL-127,9.0,C,GB-T,N,16000.0,0.074,F,"missed (rated F/P, low risk)"
+790235,FL-127,8.0,C,GB-T,N,42250.0,0.075,F,"missed (rated F/P, low risk)"
+934961,FL-099,7.0,C,S-T,Y,2700.0,0.083,F,"missed (rated F/P, low risk)"
+610017,FL-133,75.0,C,C-T,Y,900.0,0.956,G,"false alarm (rated G, high risk)"
+610014,FL-133,68.0,C,C-T,Y,900.0,0.951,G,"false alarm (rated G, high risk)"
+610039,FL-133,62.0,C,C-T,Y,800.0,0.937,G,"false alarm (rated G, high risk)"
+150030,FL-103,60.0,S,M02,Y,10750.0,0.926,G,"false alarm (rated G, high risk)"

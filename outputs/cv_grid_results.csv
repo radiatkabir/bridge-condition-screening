@@ -1,0 +1,27 @@
+model,params,CV ROC-AUC,± sd
+Logistic regression,{'C': 0.01},0.8173,0.0171
+Logistic regression,{'C': 0.1},0.8173,0.0154
+Logistic regression,{'C': 1},0.8165,0.0143
+Logistic regression,{'C': 10},0.8156,0.0144
+Random forest,"{'max_depth': 10, 'min_samples_leaf': 1}",0.8218,0.0193
+Random forest,"{'max_depth': 10, 'min_samples_leaf': 5}",0.8217,0.0193
+Random forest,"{'max_depth': 20, 'min_samples_leaf': 1}",0.822,0.0175
+Random forest,"{'max_depth': 20, 'min_samples_leaf': 5}",0.8232,0.0184
+Random forest,"{'max_depth': None, 'min_samples_leaf': 1}",0.8224,0.0172
+Random forest,"{'max_depth': None, 'min_samples_leaf': 5}",0.823,0.0181
+Gradient boosting,"{'l2_regularization': 0.0, 'learning_rate': 0.03, 'max_leaf_nodes': 15}",0.825,0.0122
+Gradient boosting,"{'l2_regularization': 0.0, 'learning_rate': 0.03, 'max_leaf_nodes': 63}",0.8211,0.0112
+Gradient boosting,"{'l2_regularization': 0.0, 'learning_rate': 0.1, 'max_leaf_nodes': 15}",0.8242,0.0121
+Gradient boosting,"{'l2_regularization': 0.0, 'learning_rate': 0.1, 'max_leaf_nodes': 63}",0.8164,0.012
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.03, 'max_leaf_nodes': 15}",0.8243,0.0123
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.03, 'max_leaf_nodes': 63}",0.8206,0.0083
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.1, 'max_leaf_nodes': 15}",0.8233,0.0112
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.1, 'max_leaf_nodes': 63}",0.8188,0.0118
+MLP,"{'alpha': 0.0001, 'hidden_layer_sizes': (64,), 'learning_rate_init': 0.001}",0.8174,0.0091
+MLP,"{'alpha': 0.0001, 'hidden_layer_sizes': (64,), 'learning_rate_init': 0.01}",0.8015,0.0333
+MLP,"{'alpha': 0.0001, 'hidden_layer_sizes': (128, 64), 'learning_rate_init': 0.001}",0.8029,0.0184
+MLP,"{'alpha': 0.0001, 'hidden_layer_sizes': (128, 64), 'learning_rate_init': 0.01}",0.7901,0.0255
+MLP,"{'alpha': 0.01, 'hidden_layer_sizes': (64,), 'learning_rate_init': 0.001}",0.8185,0.0091
+MLP,"{'alpha': 0.01, 'hidden_layer_sizes': (64,), 'learning_rate_init': 0.01}",0.8098,0.0217
+MLP,"{'alpha': 0.01, 'hidden_layer_sizes': (128, 64), 'learning_rate_init': 0.001}",0.8052,0.0189
+MLP,"{'alpha': 0.01, 'hidden_layer_sizes': (128, 64), 'learning_rate_init': 0.01}",0.792,0.0214
